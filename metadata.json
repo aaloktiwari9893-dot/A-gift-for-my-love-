@@ -1,0 +1,7 @@
+{
+  "name": "Copy of For Yogita - A Romantic Journey",
+  "description": "A beautiful interactive experience for Yogita, featuring a heart-collecting game, a special proposal, the Alokita merge animation, a love quiz, and a smiling image upload request.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
